@@ -3,7 +3,7 @@
 Open-source design and development of a laser shutter system for laboratory use.
 
 ## Overview
-This project aims to develop an open-source laser shutter system for the Chameleon Dsicovery NX Laser used in the Hedley Single Molecule Laboratory. 
+This project aims to develop an open-source laser shutter system for the Chameleon Discovery NX Laser used in the Hedley Single Molecule Laboratory. 
 
 ## Safety Disclaimer
 
