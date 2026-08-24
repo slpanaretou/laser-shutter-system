@@ -1,4 +1,4 @@
-# laser-shutter-system
+# Laser Shutter System
 
 Open-source design and development of a laser shutter system for laboratory use.
 
