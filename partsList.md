@@ -12,7 +12,7 @@ LCD - [DFR0555](https://uk.farnell.com/dfrobot/dfr0555/lcd-display-module-kit-i2
 - No reason to pick one over the other as long as it supports I2C and is cheap.
 
 Diode - Fine to use supplied diode in lab. 
-- The flyback diode is used to protect the other components form the inductive load but there are some other configurations we can test. For safety we could ideally want the solenoid to depower instantlt, however the time taken to do this is set by how fast the current can decay which is set by the forward voltage drop of the diode. 
+- The flyback diode is used to protect the other components form the inductive load but there are some other configurations we can test. For safety we could ideally want the solenoid to depower instantly, however the time taken to do this is set by how fast the current can decay which is set by the forward voltage drop of the diode. 
   - We could test effects of adding in a Zener diode. 
   
 Watchdog Timer - [SOT-23](https://uk.rs-online.com/web/p/watchdog-timers/6867506?cm_mmc=UK-PLA-DS3A-_-google-_-CSS_UK_EN_PMAX_DLG-_--_-6867506&matchtype=&&gclsrc=aw.ds&gad_source=1&gad_campaignid=23801851129&gbraid=0AAAAADkeWNP7B4vFmm_6gYV0lS9NU3sHE&gclid=CjwKCAjw48TUBhBREiwAK0GnQZ_KSy_F0AKFQfKR1UvuY5o8Kgi3nt-TfbLTFNFK04AJoi4pEKv_uRoCK10QAvD_BwE)
