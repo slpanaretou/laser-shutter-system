@@ -28,3 +28,5 @@ Watchdog Timer - [SOT-23](https://uk.rs-online.com/web/p/watchdog-timers/6867506
 
 [DC Barrel Jack](https://uk.farnell.com/switchcraft-conxall/pcl721au/dc-power-jack-2-1mm-5a-24v-tht/dp/4758696?)
 - May be able to source in Rankine. 
+
+Solenoid - [SD0837](https://uk.rs-online.com/web/p/linear-solenoids/9059944) 
