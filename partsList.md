@@ -24,7 +24,7 @@ Watchdog Timer - [SOT-23](https://uk.rs-online.com/web/p/watchdog-timers/6867506
 
 [Wall Adapter](https://uk.rs-online.com/web/p/ac-dc-adapters/2012631)
 - Possibly cheaper on other sites but need to check safety.
-- 2.1A maybe be overkill but would like to have testes solenoid and DCDC converter ideally first to be sure on requirements. 
+- 2.1A maybe be overkill but would like to have tested solenoid and DCDC converter ideally first to be sure on requirements. 
 
 [DC Barrel Jack](https://uk.farnell.com/switchcraft-conxall/pcl721au/dc-power-jack-2-1mm-5a-24v-tht/dp/4758696?)
 - May be able to source in Rankine. 
